@@ -1,0 +1,10 @@
+{
+  "image_source": "gemini_ui",
+  "video_duration": 30,
+  "quality_threshold": 0.8,
+  "add_music": true,
+  "add_sfx": false,
+  "color_grading": "teal_orange",
+  "output_format": "mp4",
+  "output_resolution": "1080p"
+}

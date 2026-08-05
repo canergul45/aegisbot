@@ -1,0 +1,43 @@
+{
+    "default_preset": "viral",
+    "whisper_model_size": "base",
+    "presets": {
+        "viral": {
+            "remove_silences": true,
+            "add_captions": true,
+            "caption_style": "viral",
+            "add_sfx": true,
+            "color_grade": "teal_orange"
+        },
+        "cinematic": {
+            "remove_silences": false,
+            "add_captions": true,
+            "caption_style": "cinematic",
+            "add_sfx": false,
+            "color_grade": "golden_hour"
+        },
+        "podcast": {
+            "remove_silences": true,
+            "add_captions": true,
+            "caption_style": "minimal",
+            "add_sfx": false,
+            "color_grade": "clean"
+        },
+        "cyberpunk": {
+            "remove_silences": true,
+            "add_captions": true,
+            "caption_style": "viral",
+            "add_sfx": true,
+            "color_grade": "cyberpunk"
+        }
+    },
+    "output": {
+        "fps": 30,
+        "crf": 18,
+        "codec": "libx264",
+        "audio_codec": "aac"
+    },
+    "sfx_library": "assets/sfx_library",
+    "luts_path": "assets/luts",
+    "fonts_path": "assets/fonts"
+}

@@ -1,0 +1,14 @@
+deepface==0.0.93
+ffmpeg-python==0.2.0
+opencv-python==4.10.0
+tf-keras==2.16.0
+BingImageCreator==0.4.10
+playwright==1.48.0
+playwright-stealth==1.0.2
+google-genai==1.0.0
+rich==13.9.4
+pillow==10.0.0
+fake-useragent==1.5.1
+numpy==1.26.4
+python-dotenv==1.0.1
+requests==2.32.3

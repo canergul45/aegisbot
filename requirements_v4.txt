@@ -1,0 +1,23 @@
+# AEGIS PROTOCOL V4.0 - Requirements
+
+# Core dependencies
+playwright>=1.40.0
+google-generativeai>=0.3.0
+aiohttp>=3.9.0
+
+# Image/Video processing  
+opencv-python>=4.8.0
+pillow>=10.1.0
+
+# AI Quality Control (optional but recommended)
+deepface>=0.0.79
+tensorflow>=2.14.0
+
+# Utilities
+python-dotenv>=1.0.0
+rich>=13.0.0
+
+# FFmpeg is also required (install separately)
+# Windows: Download from https://ffmpeg.org/download.html
+# Mac: brew install ffmpeg
+# Linux: sudo apt install ffmpeg
